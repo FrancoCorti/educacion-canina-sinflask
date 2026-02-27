@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Guardería y Adiestramiento Canino GEP</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="#inicio">
+                <img src="static/logoperro.jpg" alt="Logo GEP" class="logo-header">
+            </a>
+            
+            <button class="menu-toggle" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="nav-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#adiestramiento">Adiestramiento</a>
+                <a href="#guarderia">Guardería</a>
+                <a href="#fabrica">Fábrica</a>
+                <a href="#nosotros">Nosotros</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="seccion-hero oculto">
+            <div class="contenedor-ancho">
+                <div class="layout-dos-columnas hero-layout">
+                    <div class="hero-texto">
+                        <img src="static/logoperro.jpg" alt="Logo GEP" class="logo-hero-izquierda">
+                        <h1 class="titulo-animado">Bienvenido a GEP</h1>
+                        <p class="subtitulo-animado">Educación, cuidado y estilo profesional para tu perro.</p>
+                        <div class="animacion-delay-btn">
+                             <a href="#adiestramiento" class="btn-primario">Conocé más</a>
+                        </div>
+                    </div>
+                    <div class="hero-video-container">
+                        <video autoplay muted loop playsinline class="video-hero-derecha">
+                            <source src="static/hero-videos.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="adiestramiento" class="oculto seccion-clara">
+            <div class="contenedor-ancho">
+                <h2 class="titulo-seccion">Adiestramiento Canino</h2>
+                <div class="layout-dos-columnas">
+                    <div class="imagen-destacada">
+                        <img src="static/adiestramiento.jpg" alt="Adiestramiento GEP">
+                    </div>
+                    <div class="texto-destacado">
+                        <h3>Educación en Positivo</h3>
+                        <p>Metodologías modernas para mejorar la convivencia y el vínculo con tu perro. Trabajamos la obediencia básica y avanzada enfocados en la comunicación clara.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="guarderia" class="oculto seccion-oscura">
+            <div class="contenedor-ancho">
+                <h2 class="titulo-seccion">Guardería y Hospedaje</h2>
+                <p class="bajada-seccion">Un segundo hogar pensado 100% para su comodidad.</p>
+                <div class="layout-grilla">
+                    <div class="mini-tarjeta">
+                        <span class="icono-tarjeta">🐶</span>
+                        <h3>Espacios Seguros</h3>
+                        <p>Áreas divididas por tamaño y temperamento para garantizar el bienestar.</p>
+                    </div>
+                    <div class="mini-tarjeta">
+                        <span class="icono-tarjeta">🎾</span>
+                        <h3>Juegos y Rutina</h3>
+                        <p>Actividades supervisadas para que gasten energía de forma saludable.</p>
+                    </div>
+                    <div class="mini-tarjeta">
+                        <span class="icono-tarjeta">❤️</span>
+                        <h3>Cuidado 24/7</h3>
+                        <p>Atención personalizada y monitoreo constante durante toda su estadía.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fabrica" class="oculto seccion-clara">
+            <div class="contenedor-ancho">
+                <h2 class="titulo-seccion">Fábrica de Accesorios</h2>
+                <div class="layout-dos-columnas reverso">
+                    <div class="imagen-destacada">
+                        <img src="static/accesorios.jpg" alt="Collares GEP">
+                    </div>
+                    <div class="texto-destacado">
+                        <h3>Calidad y Resistencia</h3>
+                        <p>Diseño exclusivo y materiales de alta durabilidad para el paseo seguro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="oculto seccion-oscura">
+            <div class="contenedor-ancho">
+                <h2 class="titulo-seccion">Sobre Nosotros</h2>
+                <div class="layout-dos-columnas">
+                    <div class="texto-destacado">
+                        <h3>Pasión y Compromiso</h3>
+                        <p>En GEP, nuestra filosofía se basa en el respeto, la paciencia y el amor profundo por los perros.</p>
+                    </div>
+                    <div class="imagen-destacada">
+                        <img src="static/equipo.jpeg" alt="Equipo GEP">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/1234567890" class="btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> Escribinos
+    </a>
+
+    <script>
+        // Fix de scroll al cargar
+        if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+        window.addEventListener('load', () => { window.scrollTo(0, 0); });
+
+        // Menú Hamburguesa
+        const menuBtn = document.getElementById('menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        menuBtn.addEventListener('click', () => { navMenu.classList.toggle('active'); });
+
+        // Cerrar menú al clickear link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => { navMenu.classList.remove('active'); });
+        });
+
+        // Animaciones de entrada
+        const observador = new IntersectionObserver((entradas) => {
+            entradas.forEach((entrada) => {
+                if (entrada.isIntersecting) { entrada.target.classList.add('mostrar'); }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.oculto').forEach((s) => observador.observe(s));
+    </script>
+</body>
+</html>
